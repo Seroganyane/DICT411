@@ -1,0 +1,34 @@
+TASK MANAGEMENT SYSTEM - AGGREGATION REPORTS
+==================================================
+
+TASK STATUS REPORT:
+  Pending: 1 tasks
+  Completed: 2 tasks
+  In Progress: 1 tasks
+
+TASKS PER USER:
+  Sam: 2 tasks
+  Ponagalo: 2 tasks
+
+TOP SKILLS:
+  Coding: 1 users
+  development: 1 users
+  Programming: 1 users
+  coding: 1 users
+  Electrical Services: 1 users
+  fther: 1 users
+
+COMPLETED TASKS BY USER:
+  Sam: 1 completed tasks
+    - reyyeyeg,fghfgh
+  Ponagalo: 1 completed tasks
+    - Design,Code,clean
+
+PRODUCTIVITY REPORT:
+  Sam (Total: 2 tasks):
+    Completed: 1
+    Pending: 1
+  Ponagalo (Total: 2 tasks):
+    Completed: 1
+    In Progress: 1
+
